@@ -5,7 +5,7 @@ Dir.glob("*-day/*.rb").each do |file|
   require_relative file
 end
 
-READY_SOLUTIONS = [1, 2, 3, 4]
+READY_SOLUTIONS = [1, 2, 3, 4, 5, 7, 8]
 @benchmark_runs = 0
 @solutions_to_run = []
 
